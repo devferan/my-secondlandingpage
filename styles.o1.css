@@ -1,0 +1,395 @@
+*{
+    padding: 0rem;
+    margin: 0rem;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 16px;
+    background-color: whitesmoke;
+}
+/*HEADER*/
+
+header{
+    background-color: rgb(11, 11, 40);
+    color: beige;
+    width: 100%;
+    position: fixed;
+}
+header h1{
+    margin-right: 2px;
+    font-size: 20px;
+}
+
+header p{
+    font-size: 12px;
+    padding: 2px;
+    width: 100px;
+}
+header ul{
+    list-style-type: none;
+    padding-left: 15rem;
+    gap: 20px;
+}
+.list{
+    display: flex;
+    align-content: right;
+    text-align: center;
+    padding-left: 30rem;
+    margin-left:5rem;
+    font-size: 16px;
+}
+.joy{
+    padding-left: 8rem;
+}
+.joss{
+    display: inline-block;
+    width:auto;
+    font-size: 12px;
+    min-width: 100px;
+    height:auto;
+    padding: 5px;
+    border-radius: 30px;
+    border: 1px solid black;
+    background-color: rgb(238, 172, 4);
+    white-space: nowrap;
+}
+.joss:hover,
+.joss:active{
+    transition: ease-in-out 0.2s;
+    transform: translateY(-2px);
+    cursor: pointer;
+}
+.becky{
+    padding-left: 10px;
+}
+.becky:hover,
+.becky:active{
+    transition: ease-in-out 0.2s;
+    transform: translateY(-2px);
+    color:rgb(228, 163, 67);
+    cursor: pointer;
+    
+}
+
+
+/*MAIN BODY*/
+
+
+.main{
+    background-color: rgb(197, 197, 251);
+    background-image: url(pic10.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding-top: 5em; 
+   
+}
+.welcome{
+    font-size: 8px;
+    padding: 0.67rem;
+    text-shadow: 5px 5px 5px black;
+
+}
+.more{
+    white-space: nowrap;
+}
+h2 span{
+    color: rgb(238, 172, 4);
+    text-shadow: 0.5px 0.5px 5px black;
+}
+.experience{
+    font-size: 10px;
+    text-shadow: 2px 5px 5px black;
+}
+
+.Mbtn{
+    border: 1px solid black;
+    border-radius: 30px;
+    font-size: 10px;
+    padding: 5px;
+    margin-top: 7px;
+    background-color: rgb(238, 172, 4);
+    cursor: pointer;
+}
+.Mbtn:hover,
+.Mbtn:active{
+    transition: ease-in-out 0.2s;
+    transform: translateY(-2px);
+}
+.Check{
+    background-color: white;
+    padding: 10px;
+    width:100%;
+    display: flex;
+    justify-content: space-between;
+}
+.out{
+    text-align: center;
+    font-size: 15px;
+    display: block;
+    
+}
+.visitor{
+    text-align: right;
+    font-size: 15px;
+    display: block;
+}
+.available{
+    border: 1px solid black;
+    border-radius: 9px;
+    padding: 10px;
+    background-color: rgb(238, 172, 4);
+}
+.lists{
+    list-style-type: none;
+    background-color: rgb(241, 240, 231);
+    gap: 10px;
+    display: flex;
+    flex-direction: row;
+    margin-left: 1.5px;
+    padding: 10px;
+    font-size: 12px;
+}
+.comfort{
+    font-size: 30px;
+    font-weight: bold;
+}
+.rooms-section{
+    text-align: left;
+    padding: 1.5rem;
+    align-items: center;
+}
+.rooms-grid{
+    display: flex;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    align-content: right;
+    max-width: 1200px;
+    margin:auto;
+} 
+.rooms-grid image{
+    height: 230px;
+    position: relative;
+    overflow: hidden;
+}
+.rooms-grid img{
+    height: 100px;
+    width: 230px;
+    object-fit: cover;
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.room1 img{
+    width: 100%;
+    
+}
+.room1{
+    display: grid;
+    background-color: white;
+    overflow: hidden;
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: static;
+}
+.room1:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2);
+}
+.deluxe h3{
+    display: grid;
+}
+.price strong{
+    display: grid;
+    color: rgba(255, 196, 3, 0.943);
+    text-shadow:  0.1px 0.1px 2px black;
+}
+.ife-btn{
+    border: 1px solid black;
+    border-radius: 5px;
+    width: auto;
+    padding: 3px;
+    background-color:rgb(11, 13, 41) ;
+    color: beige;
+}
+.feran{
+    padding: 1.5rem;
+    align-content: center;
+}
+.About{
+    background-color: white;
+        padding: 1.5rem;
+        display: flex;
+    }
+.About h4{
+    font-size: 12px;
+    color: rgb(11, 13, 41);
+}
+.About h5{
+    font-size: 20px;
+    color: rgb(11, 13, 41); 
+}
+.About img{
+    width: 50%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    image-rendering: pixelated;
+    inline-size: cover;
+
+}
+.learn{
+    border: 1px solid black;
+    border-radius: 15px;
+    width: auto;
+    padding: 5px;
+    background-color:rgb(11, 13, 41) ;
+    color: beige;
+}
+.amenities{
+    background-color:whitesmoke;
+    background-image: url(pic10.jpg);
+    background-position: right center;
+    background-size: 40%;
+
+    background-repeat: no-repeat;
+    padding: 1rem;
+}
+.amenities h6{
+    font-size: 10px;
+    color: rgb(11, 13, 41); 
+}
+.amenities p{
+    font-size: 22px;
+    font-weight: bold;
+}
+.amenities ul{
+    list-style-type: none;
+    display: flex;
+    gap: 10px;
+    font-size: 12px;
+}
+
+.icon{
+    width: 50px;
+    height: 50px;
+    color: rgb(11, 13, 41);
+    align-content: center;
+    object-fit: cover;
+}
+.people{
+    color: black;
+    padding: 0.67rem;
+    background-color:rgb(249, 247, 244) ;
+}
+.people h7{
+    font-size: 10px;
+}
+.people p{
+    font-size: 20px;
+    font-weight: bold;
+}
+.comments{
+    background-color: rgb(249, 247, 244);
+    color: beige;
+    padding: 1rem;
+    display: flex;
+    gap: 10px;
+
+}
+.class1{
+    background-color: white;
+    color: black;
+    padding: 5px;
+    display: grid;
+    border-radius: 5px;
+    width: auto;
+    height: auto;
+    margin-top: 10px;
+}
+.class1 img{
+    width: 30px;
+    height: 30px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+footer{
+    background-color: rgb(3, 4, 39);
+    color: beige;
+    width: 100%;
+    padding:22px;
+    margin-right: 25px;
+}
+footer span{
+    font-size: 20px;
+}
+footer p{
+    font-size: 10px;
+    margin-left: 30px;
+}
+.subs{
+    padding-left: 65em;
+    
+}
+
+.subscribe{
+    border: 1px solid black;
+    border-radius: 10px;   
+    padding: 5px;
+    background-color: rgb(241, 173, 45);
+    font-size: 12px;
+}
+/*MOBILE*/
+@media screen and (min-width: 360px) and (max-width: 800px) {
+    .rooms-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    header {
+        padding: 5px;
+        width: 100%;
+    }
+    .list {
+        display: flex;
+        flex-wrap: nowrap;
+        gap: 0px;
+        padding-right: 0.5rem;
+        padding-left: 0.5em;
+        width: 100%;
+    }
+    .becky {
+        font-size: 14px;
+    }
+    .joss {
+        display: inline-block;
+        padding: 5px;
+        font-size: 10px;
+        min-width: 50px;
+    }
+    .joy{
+        padding-left: 1rem;
+    }
+    .Check{
+        padding: 0px;
+    }
+    .available{
+        min-width: 0px;
+        padding: 5px;
+    }
+    footer{
+        width: 100%;
+    }
+    .subs{
+        width: 100%;
+        display: flex;
+        padding-left: 20rem;
+    }
+    .subscribe{
+        max-width: fit-content;
+    }
+}
